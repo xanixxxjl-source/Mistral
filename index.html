@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistral — La vallée de Saint-Martin</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./index-DUEHv7IR.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-DFZOpg13.css">
+</head>
+<body class="loading">
+<canvas id="view"></canvas>
+<div id="lens"></div><div id="shade"></div>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="wing" viewBox="0 0 64 44"><path fill="currentColor" stroke="none" d="M1 3C22 6 34 12 41 25Q48 17 54 21L63 21L55 24C51 32 41 37 31 35L15 41L20 34Q31 32 32 29Q22 27 16 21L26 23Q12 18 9 13Q16 16 22 16Q6 10 1 3M41 20Q44 11 57 5L49 17Z"/></symbol>
+</svg>
+<header>
+ <div class="brand"><svg><use href="#wing"/></svg><i></i>
+ <button id="mode" title="Changer de mode (C)"><span>Vol libre</span><svg viewBox="0 0 20 20"><path d="m6 8 4-4 4 4M6 12l4 4 4-4"/></svg></button></div>
+ <div class="bar">
+ <button id="light" title="Changer la lumière (L)" aria-label="Changer la lumière"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></svg><span id="lightName">Heure dorée</span></button>
+ <button id="sound" class="round" title="Son (M)" aria-label="Son"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="on" d="M15.5 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path id="off" d="m16 10 5 5m0-5-5 5"/></svg></button>
+ <button id="fullscreen" class="round" title="Plein écran (F)" aria-label="Plein écran"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+ <button id="pause" class="round" title="Pause (P)" aria-label="Pause"><svg viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></svg></button>
+ </div>
+</header>
+<section id="menu">
+ <div>
+  <div class="overline" id="place">Vallée de Saint-Martin</div>
+  <h1>Mistral</h1>
+  <button id="start" disabled><svg viewBox="0 0 20 20"><path d="M5 3.8q0-1.6 1.4-.8l10.2 6.1q1.4.9 0 1.8L6.4 17q-1.4.8-1.4-.8z" fill="currentColor" stroke="none"/></svg><span>Préparation du vol…</span></button>
+  <button id="reset" title="Repartir du début">Recommencer</button>
+ </div>
+ <div id="keys">
+  <div><b><kbd>Z</kbd><kbd>S</kbd></b><span>Piquer / cabrer</span></div>
+  <div><b><kbd>Q</kbd><kbd>D</kbd></b><span>Virer</span></div>
+  <div><b><svg viewBox="0 0 20 26"><rect x="3" y="1" width="14" height="24" rx="7"/><path d="M10 6v4"/></svg></b><span>Diriger le vol</span></div>
+  <div><b><kbd>Espace</kbd></b><span>Battre des ailes</span></div>
+  <div><b><kbd>V</kbd></b><span>Mode photo</span></div>
+  <aside id="extras" hidden>Maj · Freiner &nbsp; / &nbsp; H · Masquer l’interface<br>C · Changer de mode &nbsp; / &nbsp; R · Repartir</aside>
+ </div>
+</section>
+<div id="hud">
+ <div class="gauge"><small>Vitesse</small><span id="speed">0</span> km/h</div>
+ <div id="guide"></div>
+ <div class="gauge"><small>Hauteur</small><span id="alt">0</span> m</div>
+</div>
+<div id="notice"></div>
+<div id="bearing"></div>
+<div id="photo">1 · Ensemble　 2 · Tête　 3 · Pattes　 4 · Dos　 /　 Souris · Orbite　 Molette · Zoom　 L · Lumière　 H · Masquer　 V · Retour</div>
+<div id="status" role="status"></div>
+</body></html>
